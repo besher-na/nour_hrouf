@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">نور الحروف</string>
+    <string name="subtitle_app">تعلّم بصري ممتع للأحرف والأرقام والكلمات</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_letters">الحروف</string>
+    <string name="nav_numbers">الأرقام</string>
+    <string name="nav_words">الكلمات</string>
+    <string name="nav_quiz">الألعاب</string>
+    <string name="cd_app_mascot">بومة نور الحروف</string>
+    <string name="cd_star_badge">نجمة الإنجاز</string>
+    <string name="cd_settings">إعدادات المساعدة البصرية والسمعية</string>
+    <string name="cd_speak">نطق بطيء وواضح</string>
+    <string name="cd_vibrate">اهتزاز الإيقاع</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_clear_canvas">مسح اللوحة</string>
+    <string name="cd_complete_trace">إنهاء التتبع</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "نور الحروف",
+  "description": "تطبيق تفاعلي بصري وحسي لتعليم الأطفال ضعاف السمع الحروف والأرقام والكلمات باللغة العربية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
